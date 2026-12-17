@@ -1,7 +1,7 @@
 {
   "name": "geotwin",
   "version": "0.2.0",
-  "description": "Skills for building digital twins from spatial data: coordinate systems and heights, semantic 3D city models, validation and repair, aerial and street imagery, LoD3 building facades, road space, OpenStreetMap road repair, data source priority, CityGML in Blender.",
+  "description": "Skills for building urban digital twins from spatial data: coordinate systems and heights, semantic 3D city models, validation and repair, aerial and street imagery, LoD3 building facades, road space, OpenStreetMap road repair, data source priority, CityGML in Blender.",
   "author": {
     "name": "Mehmet Akif Ortak"
   },

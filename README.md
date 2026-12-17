@@ -1,6 +1,6 @@
 # geo-skills
 
-Agent skills for building digital twins from spatial data: coordinate frames, semantic 3D city models, validation and repair, photographs as evidence, building facades from LoD2 to LoD3, road space, and which source decides when sources disagree.
+Agent skills for building urban digital twins from spatial data: coordinate frames, semantic 3D city models, validation and repair, photographs as evidence, building facades from LoD2 to LoD3, road space, and which source decides when sources disagree.
 
 The skills carry **focus**, not knowledge: what to look at, which tool to pick, when to go to a standard or a repository. Standards are pointed at, never copied. Every rule in them came from a failure that was observed, or from a source that was read.
 

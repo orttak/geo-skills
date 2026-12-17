@@ -3,13 +3,13 @@
   "owner": {
     "name": "Mehmet Akif Ortak"
   },
-  "description": "Skills for building digital twins from spatial data, as an installable Claude Code plugin.",
+  "description": "Skills for building urban digital twins from spatial data, as an installable Claude Code plugin.",
   "plugins": [
     {
       "name": "geotwin",
       "source": "./",
       "version": "0.2.0",
-      "description": "Coordinate systems and heights, semantic 3D city models, validation and repair, aerial and street imagery, LoD3 building facades, road space, OpenStreetMap road repair, data source priority, CityGML in Blender.",
+      "description": "Agent skills for urban digital twins covering coordinate systems and heights, semantic 3D city models, validation and repair, aerial and street imagery, LoD3 building facades, road space, OpenStreetMap road repair, data source priority, CityGML in Blender.",
       "category": "engineering",
       "keywords": [
         "geospatial",
