@@ -1,0 +1,3 @@
+interface:
+  display_name: "OSM Junction Consolidation"
+  short_description: "Which OSM nodes are one junction, and where approaches end"

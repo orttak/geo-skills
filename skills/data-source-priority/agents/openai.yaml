@@ -1,0 +1,3 @@
+interface:
+  display_name: "Data Source Priority"
+  short_description: "Which source decides; changes as transactions"

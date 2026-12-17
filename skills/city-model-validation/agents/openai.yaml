@@ -1,0 +1,3 @@
+interface:
+  display_name: "City Model Validation"
+  short_description: "Validate a city model, explain findings"

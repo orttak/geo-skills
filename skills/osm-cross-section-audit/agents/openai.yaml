@@ -1,0 +1,3 @@
+interface:
+  display_name: "OSM Cross-Section Audit"
+  short_description: "Lane, width and turn tags against each other and surveyed polygons"

@@ -1,0 +1,3 @@
+interface:
+  display_name: "OSM Road Audit"
+  short_description: "Review OSM road defects against imagery, surveys and routing evidence"

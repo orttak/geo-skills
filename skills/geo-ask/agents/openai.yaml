@@ -1,0 +1,5 @@
+interface:
+  display_name: "Geo Ask"
+  short_description: "Which skill fits the situation"
+policy:
+  allow_implicit_invocation: false

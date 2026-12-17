@@ -1,0 +1,3 @@
+interface:
+  display_name: "OSM Multimodal Continuity"
+  short_description: "Sidewalks and cycle ways that break, double or end"

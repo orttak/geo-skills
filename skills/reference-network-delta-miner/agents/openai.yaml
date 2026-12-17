@@ -1,0 +1,3 @@
+interface:
+  display_name: "Reference Network Delta Miner"
+  short_description: "Repair thresholds from OSM against OpenDRIVE and SUMO references"

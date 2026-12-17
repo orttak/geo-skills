@@ -1,0 +1,3 @@
+interface:
+  display_name: "Blender CityGML"
+  short_description: "Georeferenced city models inside Blender"

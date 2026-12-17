@@ -1,0 +1,35 @@
+{
+  "name": "geotwin",
+  "version": "0.2.0",
+  "description": "Skills for building digital twins from spatial data: coordinate systems and heights, semantic 3D city models, validation and repair, aerial and street imagery, LoD3 building facades, road space, OpenStreetMap road repair, data source priority, CityGML in Blender.",
+  "author": {
+    "name": "Mehmet Akif Ortak"
+  },
+  "license": "MIT",
+  "keywords": [
+    "geospatial",
+    "citygml",
+    "cityjson",
+    "digital-twin",
+    "road-space",
+    "validation",
+    "openstreetmap"
+  ],
+  "skills": [
+    "./skills/crs-and-heights",
+    "./skills/city-models",
+    "./skills/city-model-validation",
+    "./skills/city-model-repair",
+    "./skills/aerial-street-imagery",
+    "./skills/building-lod3-facades",
+    "./skills/road-space",
+    "./skills/osm-road-audit",
+    "./skills/osm-junction-consolidation",
+    "./skills/osm-cross-section-audit",
+    "./skills/osm-multimodal-continuity",
+    "./skills/reference-network-delta-miner",
+    "./skills/data-source-priority",
+    "./skills/blender-citygml",
+    "./skills/geo-ask"
+  ]
+}

@@ -1,0 +1,3 @@
+interface:
+  display_name: "Road Space"
+  short_description: "Physical, semantic and functional road layers"

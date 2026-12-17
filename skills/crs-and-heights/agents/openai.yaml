@@ -1,0 +1,3 @@
+interface:
+  display_name: "CRS and Heights"
+  short_description: "Frame card and data model before computing"
