@@ -39,15 +39,50 @@ User-invoked (only you can start it):
 
 ## Install
 
+Run the command for your agent from the project where you want to use the skills. These examples use Node.js 22.20 or later and install the full collection so the OSM tools can find their shared scripts. Replace `-p` with `-g` to install for your user account across projects.
+
+`npx` runs the `skills` CLI. The argument `orttak/geo-skills` is GitHub's `owner/repository` shorthand for `https://github.com/orttak/geo-skills`. Either form works. The CLI discovers the skills inside the repository.
+
+### Codex
+
 ```bash
-npx skills add orttak/geo-skills -a claude-code
+npx skills add orttak/geo-skills -a codex -p --skill "*"
 ```
 
-Use `-a codex` for Codex or `-a opencode` for OpenCode. Add `-g` for a user-level installation.
+### OpenCode
+
+```bash
+npx skills add orttak/geo-skills -a opencode -p --skill "*"
+```
+
+### Claude Code
+
+```bash
+npx skills add orttak/geo-skills -a claude-code -p --skill "*"
+```
 
 For a Claude Code plugin installation, run `/plugin install geotwin --marketplace orttak/geo-skills`. The plugin name is `geotwin`, so its skill guide is available as `/geotwin:geo-ask`.
 
 Project instructions that point at the skills: [templates/AGENTS.md](templates/AGENTS.md).
+
+## Update
+
+For skills installed with `npx`, run the command matching your original installation scope. The source filter limits the update to this repository. The `--discover` option also picks up skills added since you installed it. [Skills CLI reference](https://github.com/vercel-labs/skills/blob/main/docs/commands.md#skills-update)
+
+```bash
+# Project installation: run from the project root
+npx skills update -p --source orttak/geo-skills --discover
+
+# User-wide installation
+npx skills update -g --source orttak/geo-skills --discover
+```
+
+If you installed the Claude Code marketplace plugin, update it through Claude Code instead:
+
+```bash
+claude plugin marketplace update geotwin
+claude plugin update geotwin@geotwin
+```
 
 ## Layout
 
