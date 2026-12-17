@@ -33,6 +33,9 @@ Carry one representation into the network. Both at once double every pedestrian 
 - **T2, two lines cross without a node.** Either the node or the `layer` and `bridge` tag is missing. Decide which before adding a node: a false node joins two levels.
 - **M6, a cycle way without `oneway`.** Its direction is unknown, not two-way. Take it from signs or the official network; the direction of drawing says nothing.
 
+- **M7, crossing or kerb detail missing.** The script reports aggregate tag coverage. For an accessibility decision inspect the individual kerb on each side. Record height, flush access and tactile paving only where tags or dated evidence support each attribute. An unknown kerb height stays unknown.
+- **T3, possible duplicate.** Two pieces with the same end nodes and less than 0.5 m Hausdorff distance are candidates. Compare level, direction, mode, geometry and relation memberships. If they represent one physical way, preserve applicable tags and route or restriction memberships when consolidating the local copy. Recheck the affected movements.
+
 Separate components are no proof of an error: real cycle networks are fragmented. A parallel path is no gap either.
 
 ## 4. Draw only confirmed links

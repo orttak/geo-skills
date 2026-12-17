@@ -56,7 +56,6 @@ Project instructions that point at the skills: [templates/AGENTS.md](templates/A
 | `skills/<name>/SKILL.md` | the skill |
 | `skills/<name>/*.md` | reference a branch of the skill reaches: `STANDARDS.md` (pointers), `TOOLS.md` (tools with observed limits and a probe), others |
 | `skills/<name>/scripts/` | deterministic checks with a `selftest`; the four OSM skills share `osmnet.py` and are installed together |
-| `RESEARCH_OSM_DEFECTS_AND_REPAIRS.md` | literature, taxonomy and measurements behind the OSM skills |
 | `skills/<name>/LOCAL.md` | this machine's paths; not in version control |
 | `GLOSSARY.md` | the words the skills think with |
 | `INVARIANTS.md` | what software must enforce, and which software does |

@@ -58,4 +58,4 @@ Converters cut back too little: netconvert gave 7 m where the surveyed lane ende
 
 Done when every proposal is accepted, rejected or listed as open with its reason; every signalised approach has an observed stop line or is listed; and every restriction at risk was tested in the output.
 
-Thresholds are priors from German cities. For another region call the Skill tool with "reference-network-delta-miner". Lane counts come next: call the Skill tool with "osm-cross-section-audit". Evidence and taxonomy: `RESEARCH_OSM_DEFECTS_AND_REPAIRS.md` in the repository root, codes J1 to J7.
+Thresholds are priors from German cities. For another region call the Skill tool with "reference-network-delta-miner". Lane counts come next: call the Skill tool with "osm-cross-section-audit".

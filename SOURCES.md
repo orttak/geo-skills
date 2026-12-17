@@ -24,7 +24,7 @@ Public OGC, ASAM and national documents are pointed at from each skill's `STANDA
 
 ## OSM road repair
 
-Papers, documentation, source code and forum threads are listed with links in `RESEARCH_OSM_DEFECTS_AND_REPAIRS.md`. Taken: definitions and failure reports, restated. No code was copied. The DLR OpenDRIVE maps, the SUMO scenarios and OSM (ODbL) were measured; only distances, counts and shares are published, no geometry.
+The [archived research notes](https://github.com/orttak/geo-skills/blob/5d2816934cf0c8d3044daf223d85c88f151e0a2a/RESEARCH_OSM_DEFECTS_AND_REPAIRS.md) give the original bibliography, per-city measurements and calibration data. The current skills describe the operational rules. Taken: definitions and failure reports, restated. No code was copied. The DLR OpenDRIVE maps, the SUMO scenarios and OSM (ODbL) were measured; only distances, counts and shares are published, no geometry.
 
 The road source audit links to Geofabrik extracts, Osmium, JOSM Validator, Kaart, MapWithAI, Mapillary and NetworkX at the point of use. It distributes no external imagery or road geometry.
 

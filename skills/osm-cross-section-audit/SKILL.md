@@ -43,6 +43,8 @@ Choose the classes so that a cut from kerb to kerb is gap-free: take cycle lanes
 | S7 | width impossible for the count | prefer the surveyed width, keep both values |
 | S1 | no count on a main street | leave it unknown and hand the unknown on. A class default is a guess |
 
+Before shifting an offset way, inspect `placement` and the date of the carriageway survey. A mapper may have placed the line away from the centre intentionally.
+
 Cuts are read 20 m or more away from junction nodes; inside a junction widths and counts mean nothing.
 
 ## 4. Decide a lane count
