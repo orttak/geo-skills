@@ -4,12 +4,6 @@ Agent skills for building digital twins from spatial data: coordinate frames, se
 
 The skills carry **focus**, not knowledge: what to look at, which tool to pick, when to go to a standard or a repository. Standards are pointed at, never copied. Every rule in them came from a failure that was observed, or from a source that was read.
 
-## Credits and inspiration
-
-Matt Pocock's `writing-for-agents` shaped how we write each skill: keep the common steps in `SKILL.md`, link to detail when a task needs it, and tell the agent how to check its work. His `ask-matt` skill inspired `geo-ask`, our guide to choosing a skill for a geospatial task. [Matt Pocock's skills repository](https://github.com/mattpocock/skills/tree/4cf254eb8ad1036500595515332f8b3030c25cce)
-
-The spatial workflows also draw on TUM GIS's 3DCityDB work for inspecting semantic city models, TerraLabAI for evaluating on held-out data, and muend for recording vertical datums and checks that could not run. [Sources, revisions and licences](SOURCES.md)
-
 ## Skills
 
 Model-invoked (the agent reaches for them; you can also type the name):
@@ -97,6 +91,12 @@ claude plugin update geotwin@geotwin
 | `SCOPE.md` | the bar for changing a skill |
 | `SOURCES.md` | what was taken from where, under which licence |
 | `evals/` | cases and results |
+
+## Credits and inspiration
+
+Matt Pocock's `writing-for-agents` shaped how we write each skill: keep the common steps in `SKILL.md`, link to detail when a task needs it, and tell the agent how to check its work. His `ask-matt` skill inspired `geo-ask`, our guide to choosing a skill for a geospatial task. [Matt Pocock's skills repository](https://github.com/mattpocock/skills/tree/4cf254eb8ad1036500595515332f8b3030c25cce)
+
+The spatial workflows also draw on TUM GIS's 3DCityDB work for inspecting semantic city models, TerraLabAI for evaluating on held-out data, and muend for recording vertical datums and checks that could not run. [Sources, revisions and licences](SOURCES.md)
 
 ## Licence
 
