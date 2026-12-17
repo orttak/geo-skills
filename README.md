@@ -1,10 +1,14 @@
-# geotwin skills
+# geo-skills
 
 Agent skills for building digital twins from spatial data: coordinate frames, semantic 3D city models, validation and repair, photographs as evidence, building facades from LoD2 to LoD3, road space, and which source decides when sources disagree.
 
 The skills carry **focus**, not knowledge: what to look at, which tool to pick, when to go to a standard or a repository. Standards are pointed at, never copied. Every rule in them came from a failure that was observed, or from a source that was read.
 
-They follow the authoring rules of [mattpocock/skills](https://github.com/mattpocock/skills) (`writing-for-agents`) and work beside its process skills. They do not depend on them.
+## Credits and inspiration
+
+Matt Pocock's `writing-for-agents` shaped how we write each skill: keep the common steps in `SKILL.md`, link to detail when a task needs it, and tell the agent how to check its work. His `ask-matt` skill inspired `geo-ask`, our guide to choosing a skill for a geospatial task. [Matt Pocock's skills repository](https://github.com/mattpocock/skills/tree/4cf254eb8ad1036500595515332f8b3030c25cce)
+
+The spatial workflows also draw on TUM GIS's 3DCityDB work for inspecting semantic city models, TerraLabAI for evaluating on held-out data, and muend for recording vertical datums and checks that could not run. [Sources, revisions and licences](SOURCES.md)
 
 ## Skills
 
@@ -36,10 +40,12 @@ User-invoked (only you can start it):
 ## Install
 
 ```bash
-npx skills add <path-or-repo> -a claude-code   # or -a codex, -a opencode; add -g for user level
+npx skills add orttak/geo-skills -a claude-code
 ```
 
-As a Claude Code plugin the skills are namespaced: `/geotwin:city-models`.
+Use `-a codex` for Codex or `-a opencode` for OpenCode. Add `-g` for a user-level installation.
+
+For a Claude Code plugin installation, run `/plugin install geotwin --marketplace orttak/geo-skills`. The plugin name is `geotwin`, so its skill guide is available as `/geotwin:geo-ask`.
 
 Project instructions that point at the skills: [templates/AGENTS.md](templates/AGENTS.md).
 
