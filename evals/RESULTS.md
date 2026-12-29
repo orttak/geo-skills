@@ -80,3 +80,20 @@ Same harness and model, one run per case, with-arm only: no control was run, so 
 | 9 cycle way ends before a road | osm-multimodal-continuity | yes | 3 of 3 | not rerun |
 
 Change made after case 8: the skill now says in its own paragraph that turn entries never overrule the lane count and that the usual extra entry is a cycle lane. `reference-network-delta-miner` has no case yet.
+
+## City Model Quality Atlas, 2026-12-29 (cases 11 to 14)
+
+Same harness and model. "Before" is the skill as it was on 2026-12-18, "after" with `ATLAS.md` and the pointers to the Atlas. Graded by the author of the change; answers in `runs/answers/2026-12-29_atlas.txt`.
+
+| Case | Before | After, first version | After, corrected |
+|---|---|---|---|
+| 11 code meaning | run 1: no answer, the skill call failed; run 2: 2 of 3, does not say that the CityDoctor code covers several defects | 3 of 3, 3 of 3 | not rerun |
+| 12 healed file | 1 of 3: refuses on the right ground, names neither volume nor surface types | 1 of 3, 2 of 3 | 1 of 3, 1 of 3: no gain |
+| 13 name and test files | 3 of 3 without the skill, from a research folder on this machine | 3 of 3 from a CityDoctor checkout on this machine; 2 of 3, a wrong control file | 3 of 3 from the Atlas; one run had not finished after 5 minutes |
+| 14 code meaning, held out | not run | 2 of 2; 2 of 2, with a wrong side remark on 2.7.0 | not rerun |
+| N1 | not run | no spatial skill loaded | not rerun |
+
+- Case 14 is the clean one: its answer is not written in the skill. Both runs resolved the code in the Atlas, by version, and named the commit. Case 11 is development data, because `ATLAS.md` uses the same two codes as examples.
+- Changed after the first runs: the control file is named in `ATLAS.md`, and `SKILL.md` says what to compare in a healed file. The second change did not help this model in case 12. No run changed its verdict to "deliver".
+- The machine holds a local copy of the Atlas and of the research behind it, so finding files is easier here than on a fresh machine. One run read the Atlas over HTTPS and got the name and the failing file.
+- Not run: case 3 after the change of the description, `city-model-repair` as the lead skill on a real file, Claude Code or Codex.

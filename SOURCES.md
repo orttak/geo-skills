@@ -13,14 +13,18 @@ What was read, at which commit, under which licence, and what was taken. Nothing
 | Source | Commit | Licence | Taken |
 |---|---|---|---|
 | [tum-gis/3dcitydb-mcp-server](https://github.com/tum-gis/3dcitydb-mcp-server) | `3e99128` | Apache-2.0 | static against dynamic context; the four model rules; property-mediated geometry joins and relation types; the list of footprint-only functions; capability probing; the all-null result rule; naming the source of an ambiguous quantity; codelist lookup by qualified key |
-| Kanna, K. and Kolbe, T. H. (2026), Enabling AI Agents for Semantic 3D City Models through Automated Domain Context Generation, ISPRS Annals XII-4/W1-2026, 211-218 | n/a | CC BY 4.0 | the dataset-card method: only what the data contains enters context; first-attempt against corrected results reported apart |
+| Kanna, K. and Kolbe, T. H. (2026), [Enabling AI Agents for Semantic 3D City Models through Automated Domain Context Generation](https://isprs-annals.copernicus.org/articles/XII-4-W1-2026/211/2026/isprs-annals-XII-4-W1-2026-211-2026.html), ISPRS Annals XII-4/W1-2026, 211-218 | n/a | CC BY 4.0 | the dataset-card method: only what the data contains enters context; first-attempt against corrected results reported apart |
 | [TerraLabAI/geoai-skills](https://github.com/TerraLabAI/geoai-skills) | `fa3d4f7` | MIT | assign against transform; counting after every step; resolution needed per object; scoring on a sample not used for tuning; the admission test for a skill |
 | [muend/geoai-skills](https://github.com/muend/geoai-skills) | `b3a642d` | MIT | three verdicts with abstention never a pass; recording the vertical datum in the output; last-verified dates on standards tables; routing lessons (trigger in the description, precondition first, scoped ownership) |
 | [dekart-xyz/geosql](https://github.com/dekart-xyz/geosql) | `7442a4b` | MIT | discover the schema before querying; probing a function on literal input; the latitude-first trap |
 
+## City Model Quality Atlas
+
+[orttak/City-Model-Quality-Atlas](https://github.com/orttak/City-Model-Quality-Atlas), commit `0684822`, same author. Records are MIT; the test models are GPL or LGPL. The skills point to it and copy no record and no test model. Taken: the lessons on codes, validators and healers in `city-model-validation` and `city-model-repair`, measured in December 2026 on small public test files. The rise from 35 to 644 buildings comes from a published study of CityGmlHealer on Dresden; the Atlas names it in the guide for wrong surface types.
+
 ## Standards
 
-Public OGC, ASAM and national documents are pointed at from each skill's `STANDARDS.md` with document number and section. Rules in `building-lod3-facades/RULES.md` are paraphrased from the cited sections.
+The [city model references](skills/city-models/STANDARDS.md) link to OGC editions, CityJSON releases and schema packages. The [road references](skills/road-space/STANDARDS.md) identify ASAM's linking concept, the TUM Road2CityGML3 guideline and the Schwab, Beil and Kolbe pipeline paper separately. Each publisher retains its own distribution terms. Rules in `building-lod3-facades/RULES.md` are paraphrased from the cited sections.
 
 ## OSM road repair
 

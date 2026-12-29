@@ -3,6 +3,8 @@ name: road-space
 description: Model road space and transport networks in three linked layers, physical, semantic and functional. Use when working with lanes, carriageways, kerbs, sidewalks, cycle tracks, junctions, lane connections, turn restrictions or routing; with OSM, OpenDRIVE, SUMO, CommonRoad or CityGML Transportation; or when a network has dead ends, wrong lane counts, reversed lanes or broken foot and cycle continuity.
 ---
 
+For a Transportation definition, example dataset or OpenDRIVE linking reference, use [STANDARDS.md](STANDARDS.md). Identify the standard, guideline or worked example behind the answer. For local copies and pipeline reports see `LOCAL.md` if present.
+
 Road space has three **layers**, and an object belongs to one of them:
 
 - **Physical**: surfaces, boundaries, widths, kerbs, islands, heights. Observed or surveyed.

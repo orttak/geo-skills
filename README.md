@@ -12,7 +12,7 @@ Model-invoked (the agent reaches for them; you can also type the name):
 |---|---|
 | [crs-and-heights](skills/crs-and-heights/SKILL.md) | frame card and data model before any computation; crossings; accounting after every step |
 | [city-models](skills/city-models/SKILL.md) | CityGML, CityJSON, 3DCityDB: dataset card first, four model rules, codes, identity |
-| [city-model-validation](skills/city-model-validation/SKILL.md) | validators, their blind spots, inherited against introduced findings, three verdicts |
+| [city-model-validation](skills/city-model-validation/SKILL.md) | validators, their blind spots, what an error code means, inherited against introduced findings, three verdicts |
 | [city-model-repair](skills/city-model-repair/SKILL.md) | one targeted repair on a working copy, measured afterwards |
 | [aerial-street-imagery](skills/aerial-street-imagery/SKILL.md) | photographs to measurements: camera model, usability, bounded registration, detectors, what a vision model may be asked |
 | [building-lod3-facades](skills/building-lod3-facades/SKILL.md) | windows, doors and balconies on an existing building, from evidence |
@@ -30,6 +30,19 @@ User-invoked (only you can start it):
 | Skill | For |
 |---|---|
 | [geo-ask](skills/geo-ask/SKILL.md) | which skill fits the situation |
+
+## Find a document or download
+
+| Question | Start here |
+|---|---|
+| Which CityGML edition, module XSD or CityJSON schema applies? | [OGC documents, schema packages and examples](skills/city-models/STANDARDS.md) |
+| Which converter preserves the objects I need? | [Conversion checks](skills/city-models/CONVERSION.md) and [tool downloads](skills/city-models/TOOLS.md) |
+| Where are CityDoctor2 and its validation plan? | [Validation tools](skills/city-model-validation/TOOLS.md) |
+| What does an error code mean, which test model shows it, what is known about its repair? | [City Model Quality Atlas](https://github.com/orttak/City-Model-Quality-Atlas), and [how the skills use it](skills/city-model-validation/ATLAS.md) |
+| How are roads linked across OpenDRIVE and CityGML? | [Transportation standards, ASAM concept paper and TUM examples](skills/road-space/STANDARDS.md) |
+| Where is the Blender add-on and how do I check an export? | [City Modeler workflow](skills/blender-citygml/SKILL.md) |
+
+Each skill can use an optional, untracked `LOCAL.md` for offline copies, test inputs and local tool paths. A fresh clone uses the publisher links.
 
 ## Install
 

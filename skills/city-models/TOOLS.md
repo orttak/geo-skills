@@ -1,6 +1,12 @@
 # City model tools
 
-Last verified: 2026-12-15. Review when a tool below changes its major version.
+Last verified: 2026-12-15 for tool observations. Project links checked 2026-12-18. Review when a tool below changes its major version.
+
+## Get the tool or inspect its mapping
+
+- For GML statistics, schema checks and conversion, use [citygml-tools releases](https://github.com/citygml4j/citygml-tools/releases) and the [command guide](https://github.com/citygml4j/citygml-tools). For Java bindings see [citygml4j](https://github.com/citygml4j/citygml4j).
+- For CityJSON, check [cjio installation and supported versions](https://cjio.readthedocs.io/en/latest/) against the file edition. Find the schema separately in [STANDARDS.md](STANDARDS.md).
+- For OpenDRIVE, use the [r:trån repository](https://github.com/tum-gis/rtron) and its Releases link for the JAR. Record the build and conversion options with the output.
 
 ## Which tool for which job
 

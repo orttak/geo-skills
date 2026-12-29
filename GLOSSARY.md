@@ -18,6 +18,10 @@ The words the skills think with. A term a standard defines is used as the standa
 
 **Finding**: one validator's claim about a model, with the validator's name and version. _Avoid_: error (a finding can be a limit of the validator).
 
+**Defect**: what is wrong in the model, whatever tool reports it. One code can stand for several defects, and one defect has a code in several tools. Ids come from the City Model Quality Atlas.
+
+**Requirement**: a rule of one version of a standard. A tool or a delivery profile can ask for more.
+
 **Inherited, introduced**: a finding present in the unchanged source, or new since.
 
 **Verdict**: pass, fail or not checked. Not checked is never a pass.

@@ -5,11 +5,13 @@ description: CityGML, CityJSON and 3DCityDB datasets. Load before opening the fi
 
 A city model is **classified objects with relations**; geometry hangs off them by role and LoD. The standard defines hundreds of classes; a dataset uses a handful. What matters is what this dataset contains, and that is read from the data.
 
+For a definition, version comparison or download request, go straight to [STANDARDS.md](STANDARDS.md). Give the document number or release, the relevant clause or schema file and the publisher link. Use `LOCAL.md` for offline copies if available. The dataset steps below apply when working on actual data.
+
 ## 1. Make the dataset card
 
 Run the profiler listed in [TOOLS.md](TOOLS.md) for the format and keep its report beside your working copy. The **card** states: standard version and encoding, reference systems, extent with heights, LoDs present, object count per class, geometry count per type, generic attribute names, and how objects nest.
 
-Speak about the dataset from the card. Counts and totals come from the card or from a query, never from reading the file by eye. A class, property or LoD absent from the card is absent from the dataset: say so instead of querying for it.
+Counts and totals come from the card or from a query. Before reporting a class, property or LoD as absent, check that the profiler covered it, including any declared extension. Query the source if coverage is unclear.
 
 The version decides the rules: openings exist only in LoD3 and LoD4 in CityGML 2.0 and in every LoD in 3.0; 3.0 fills an opening with a surface or with a space of its own. Official data is often older than it is labelled.
 
@@ -42,4 +44,4 @@ Writing an object touches its relations, its geometry roles and its envelope tog
 
 Done when the card of the written file is in the report beside the card of the input, with every difference explained.
 
-For the definition of a class or property, go to the standard in STANDARDS.md at the module of that class; where the document and the schema disagree, the schema leads. To convert between encodings, read [CONVERSION.md](CONVERSION.md). To query a 3DCityDB, read [DATABASE.md](DATABASE.md). If `LOCAL.md` exists here, read it for local tools.
+To convert between encodings, read [CONVERSION.md](CONVERSION.md). To query a 3DCityDB, read [DATABASE.md](DATABASE.md). If `LOCAL.md` exists here, read it for local tools.

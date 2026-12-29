@@ -7,6 +7,8 @@ Blender is a single-precision modelling tool holding a double-precision, semanti
 
 ## Reach the add-on
 
+For installation and format support, start with [City Modeler, Installation and File formats](https://github.com/digitalcityscience/City-Modeler). Match the checkout to the installed extension. For sample files and offline schemas check `LOCAL.md` if present. A documentation lookup needs no Blender session.
+
 [City Modeler](https://github.com/digitalcityscience/City-Modeler) is the add-on these rules were learned on. Its agent interface is `shared/agent_api.py`; every command returns a result with `ok`, `error_code` and `message`. Read `AGENTS.md` in its repository before the first call: it is the single source for commands, repair policy and error reporting. With another add-on, find its scripted interface first and apply the rules below.
 
 Choose the route by what the session offers:

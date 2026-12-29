@@ -32,6 +32,7 @@ A lesson that fails any of the three stays where it arose.
 | Decided | Why |
 |---|---|
 | No embedded standards or PDFs | they grow without bound; the agent needs to know when and where to look |
+| Error codes, defect definitions, test models and per-defect repair knowledge live in the City Model Quality Atlas | one place that is checked by a program; the skills say when to look and keep only what was seen on real data |
 | No vector database, no knowledge CLI, no record schema | a few Markdown tables are searched with file search; build an index only after an agent fails twice to find an existing entry |
 | Names use the words of the field, object first (`city-model-repair`, `road-space`) | a person must recognise the subject from the name |
 | Experiment method and tool reuse are not skills of their own | each rule sits in the skill of the work where it was learned |

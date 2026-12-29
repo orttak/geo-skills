@@ -13,8 +13,8 @@ The agent reaches for these on its own; you can also name them.
 | Situation | Skill |
 |---|---|
 | Any coordinates, rasters, vectors, point clouds or meshes are read, compared or converted; a result is shifted, mirrored or scaled | `crs-and-heights` |
-| A CityGML, CityJSON or 3DCityDB dataset is read, queried, written or converted; a converter or parser is about to be written | `city-models` |
-| A model was changed, or its validity is in question, or validators disagree | `city-model-validation` |
+| Find a CityGML or CityJSON standard, schema or example by edition, work on city data or query a 3DCityDB | `city-models` |
+| A model was changed, or its validity is in question, or validators disagree; an error code must be explained, or test models and names are needed for a check of your own (both from the [City Model Quality Atlas](https://github.com/orttak/City-Model-Quality-Atlas)) | `city-model-validation` |
 | A validator finding must be fixed | `city-model-repair` |
 | A photo, orthophoto, oblique image or texture is used as evidence; a detector or vision model is chosen | `aerial-street-imagery` |
 | Windows, doors or balconies are added to an LoD2 building to raise it to LoD3 | `building-lod3-facades` |
@@ -41,7 +41,7 @@ The agent reaches for these on its own; you can also name them.
 |---|---|
 | Scope of a new piece of work is fuzzy | `/grill-with-docs`; the planning questions come from `crs-and-heights` |
 | Something is shifted, broken or inconsistent and the cause is unknown | `/diagnosing-bugs`: one command that goes red on this bug, then the frame hypotheses in order |
-| A standard or a tool's source code must be read | `/research` |
+| The relevant spatial skill's standards and tool references leave a research question open | `/research` |
 | A design question cannot be settled on paper | `/prototype` |
 | Words are used two ways | `/domain-modeling` |
 | Work spans several sessions | `/to-spec`, then `/to-tickets`, then `/implement` per slice; a slice is one building, one corridor or one junction |
