@@ -1,8 +1,20 @@
-# geo-skills
+# City Model Skills
 
 Agent skills for building urban digital twins from spatial data: coordinate frames, semantic 3D city models, validation and repair, photographs as evidence, building facades from LoD2 to LoD3, road space, and which source decides when sources disagree.
 
 The skills carry **focus**, not knowledge: what to look at, which tool to pick, when to go to a standard or a repository. Standards are pointed at, never copied. Every rule in them came from a failure that was observed, or from a source that was read.
+
+## One ecosystem, three projects
+
+These skills are one of three open projects for semantic 3D city models. Each works on its own; together they cover the work from the question to the corrected model.
+
+| Project | Role | What it gives you |
+|---|---|---|
+| **City Model Skills** (this repository) | how to work | the steps, tools and checks an AI agent follows |
+| [City Model Quality Atlas](https://github.com/orttak/City-Model-Quality-Atlas) ([website](https://orttak.github.io/City-Model-Quality-Atlas/)) | what is wrong | what each error code means, test models that show the defect, what is known about its repair |
+| [City Modeler](https://github.com/orttak/City-Modeler) | where you edit | a Blender add-on to draw, edit, check and export CityGML and CityJSON, with 3DCityDB |
+
+An example: a validator reports val3dity 302. [city-model-validation](skills/city-model-validation/SKILL.md) looks the code up [in the Atlas](skills/city-model-validation/ATLAS.md), [city-model-repair](skills/city-model-repair/SKILL.md) makes one targeted repair on a working copy, and [blender-citygml](skills/blender-citygml/SKILL.md) covers the case where that happens in City Modeler.
 
 ## Skills
 
@@ -48,27 +60,27 @@ Each skill can use an optional, untracked `LOCAL.md` for offline copies, test in
 
 Run the command for your agent from the project where you want to use the skills. These examples use Node.js 22.20 or later and install the full collection so the OSM tools can find their shared scripts. Replace `-p` with `-g` to install for your user account across projects.
 
-`npx` runs the `skills` CLI. The argument `orttak/geo-skills` is GitHub's `owner/repository` shorthand for `https://github.com/orttak/geo-skills`. Either form works. The CLI discovers the skills inside the repository.
+`npx` runs the `skills` CLI. The argument `orttak/City-Model-Skills` is GitHub's `owner/repository` shorthand for `https://github.com/orttak/City-Model-Skills`. Either form works. The CLI discovers the skills inside the repository.
 
 ### Codex
 
 ```bash
-npx skills add orttak/geo-skills -a codex -p --skill "*"
+npx skills add orttak/City-Model-Skills -a codex -p --skill "*"
 ```
 
 ### OpenCode
 
 ```bash
-npx skills add orttak/geo-skills -a opencode -p --skill "*"
+npx skills add orttak/City-Model-Skills -a opencode -p --skill "*"
 ```
 
 ### Claude Code
 
 ```bash
-npx skills add orttak/geo-skills -a claude-code -p --skill "*"
+npx skills add orttak/City-Model-Skills -a claude-code -p --skill "*"
 ```
 
-For a Claude Code plugin installation, run `/plugin install geotwin --marketplace orttak/geo-skills`. The plugin name is `geotwin`, so its skill guide is available as `/geotwin:geo-ask`.
+For a Claude Code plugin installation, run `/plugin install geotwin --marketplace orttak/City-Model-Skills`. The plugin name is `geotwin`, so its skill guide is available as `/geotwin:geo-ask`.
 
 Project instructions that point at the skills: [templates/AGENTS.md](templates/AGENTS.md).
 
@@ -78,11 +90,13 @@ For skills installed with `npx`, run the command matching your original installa
 
 ```bash
 # Project installation: run from the project root
-npx skills update -p --source orttak/geo-skills --discover
+npx skills update -p --source orttak/City-Model-Skills --discover
 
 # User-wide installation
-npx skills update -g --source orttak/geo-skills --discover
+npx skills update -g --source orttak/City-Model-Skills --discover
 ```
+
+This repository was formerly called `geo-skills`. Skills installed under that name keep it as their source, so the filter above does not find them: run the install command once more, or use `--source orttak/geo-skills`.
 
 If you installed the Claude Code marketplace plugin, update it through Claude Code instead:
 
